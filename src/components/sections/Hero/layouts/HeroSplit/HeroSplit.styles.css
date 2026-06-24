@@ -1,0 +1,42 @@
+.hero-split {
+  padding: clamp(3rem, 7vw, 6rem) 0 clamp(4rem, 8vw, 7rem);
+}
+
+.hero-split__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.hero-split__headline {
+  margin-bottom: 1.5rem;
+}
+
+.hero-split__sub {
+  max-width: 30rem;
+  margin-bottom: 2.25rem;
+}
+
+.hero-split__actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.hero-split__media .media {
+  max-width: 460px;
+  margin-left: auto;
+}
+
+@media (max-width: 860px) {
+  .hero-split__grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .hero-split__media .media {
+    max-width: 100%;
+    margin: 0;
+  }
+}

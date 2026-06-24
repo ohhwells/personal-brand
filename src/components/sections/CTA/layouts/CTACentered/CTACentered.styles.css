@@ -1,0 +1,32 @@
+.cta-centered {
+  text-align: center;
+}
+
+.cta-centered__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cta-centered__headline {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  margin-bottom: 1rem;
+}
+
+.cta-centered__sub {
+  color: var(--brand-text-muted);
+  font-size: 1.05rem;
+  max-width: 34rem;
+}
+
+.cta-centered__sub.is-dark {
+  color: var(--brand-on-primary-muted);
+}
+
+.cta-centered__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+}

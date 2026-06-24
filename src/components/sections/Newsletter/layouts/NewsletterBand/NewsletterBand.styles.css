@@ -1,0 +1,30 @@
+.newsletter-band {
+  text-align: center;
+}
+
+.newsletter-band__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.newsletter-band__heading {
+  margin-bottom: 0.85rem;
+  max-width: 20ch;
+}
+
+.newsletter-band__sub {
+  color: var(--brand-on-primary-muted);
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
+.newsletter-band__form {
+  margin: 0 auto;
+}
+
+.newsletter-band__footnote {
+  color: var(--brand-on-primary-faint);
+  font-size: 0.82rem;
+  margin-top: 1.25rem;
+}

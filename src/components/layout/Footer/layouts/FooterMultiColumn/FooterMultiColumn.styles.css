@@ -1,0 +1,141 @@
+.footer {
+  position: relative;
+  background: var(--brand-primary);
+  color: var(--brand-on-primary);
+  padding: 5.5rem 0 2.5rem;
+  overflow: hidden;
+}
+
+
+.footer > * {
+  position: relative;
+  z-index: 1;
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  flex-wrap: wrap;
+  padding-bottom: 4rem;
+}
+
+.footer__newsletter {
+  flex: 1 1 320px;
+  max-width: 440px;
+}
+
+.footer__heading {
+  font-family: var(--brand-font-heading);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin-bottom: 0.85rem;
+  color: var(--brand-on-primary);
+}
+
+.footer__subtext {
+  font-size: 0.95rem;
+  color: var(--brand-on-primary-muted);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  max-width: 340px;
+}
+
+.footer__cols {
+  display: flex;
+  gap: 4.5rem;
+}
+
+.footer__col-heading {
+  font-family: var(--brand-font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 1.1rem;
+}
+
+.footer__col-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.footer__col-link {
+  font-size: 0.92rem;
+  color: var(--brand-on-primary-muted);
+  transition: color 0.2s ease;
+}
+
+.footer__col-link:hover {
+  color: var(--brand-on-primary);
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--brand-primary-border);
+  flex-wrap: wrap;
+}
+
+.footer__copyright {
+  font-size: 0.82rem;
+  color: var(--brand-on-primary-faint);
+}
+
+.footer__legal {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.footer__legal-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.footer__legal-link {
+  font-size: 0.82rem;
+  color: var(--brand-on-primary-muted);
+  transition: color 0.2s ease;
+}
+
+.footer__legal-link:hover {
+  color: var(--brand-accent);
+}
+
+.footer__legal-sep {
+  color: var(--brand-on-primary-faint);
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 4rem 0 2rem;
+  }
+  .footer__top {
+    gap: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+  .footer__cols {
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer__cols {
+    gap: 2rem;
+    width: 100%;
+  }
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,16 @@
+.hero-minimal {
+  padding: clamp(3.5rem, 8vw, 7rem) 0 clamp(2.5rem, 5vw, 4rem);
+}
+
+.hero-minimal .eyebrow {
+  margin-bottom: 1.25rem;
+}
+
+.hero-minimal__headline {
+  margin-bottom: 1.25rem;
+  max-width: 16ch;
+}
+
+.hero-minimal__sub {
+  max-width: 34rem;
+}

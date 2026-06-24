@@ -1,0 +1,62 @@
+.hero-overlay {
+  position: relative;
+  margin-top: -76px; /* slide under the sticky glass navbar */
+  min-height: clamp(620px, 92vh, 880px);
+  display: flex;
+  align-items: center;
+  color: var(--brand-on-primary);
+  overflow: hidden;
+}
+
+.hero-overlay__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-overlay__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+      180deg,
+      rgba(20, 14, 28, 0.5) 0%,
+      rgba(20, 14, 28, 0.68) 52%,
+      rgba(20, 14, 28, 0.94) 100%
+    ),
+    linear-gradient(90deg, rgba(20, 14, 28, 0.55) 0%, transparent 70%);
+}
+
+.hero-overlay .container {
+  position: relative;
+  z-index: 1;
+  padding-top: 76px;
+}
+
+.hero-overlay__content {
+  max-width: 760px;
+}
+
+.hero-overlay .eyebrow {
+  margin-bottom: 1.5rem;
+}
+
+.hero-overlay__headline {
+  color: var(--brand-on-primary);
+  margin-bottom: 1.5rem;
+}
+
+.hero-overlay__sub {
+  font-family: var(--brand-font-body);
+  font-size: clamp(1.1rem, 1.7vw, 1.35rem);
+  line-height: 1.55;
+  color: var(--brand-on-primary-muted);
+  max-width: 38rem;
+  margin-bottom: 2.25rem;
+}
+
+.hero-overlay__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}

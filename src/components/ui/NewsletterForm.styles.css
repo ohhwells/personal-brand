@@ -1,0 +1,53 @@
+.newsletter-form {
+  display: flex;
+  gap: 0.6rem;
+  width: 100%;
+  max-width: 540px;
+}
+
+.newsletter-form--stacked {
+  flex-direction: column;
+  max-width: 100%;
+}
+
+.newsletter-form__input {
+  flex: 1;
+  min-width: 0;
+}
+
+.newsletter-form--inline .btn {
+  flex-shrink: 0;
+}
+
+.newsletter-form__success {
+  font-family: var(--brand-font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--brand-text);
+}
+
+.newsletter-form__success.is-dark {
+  color: var(--brand-on-primary);
+}
+
+/* Dark theme (on charcoal bands) */
+.newsletter-form.is-dark .input {
+  background: rgba(250, 248, 244, 0.06);
+  border-color: var(--brand-primary-border);
+  color: var(--brand-on-primary);
+}
+
+.newsletter-form.is-dark .input::placeholder {
+  color: var(--brand-on-primary-faint);
+}
+
+.newsletter-form.is-dark .input:focus {
+  border-color: var(--brand-on-primary);
+  box-shadow: none;
+}
+
+@media (max-width: 520px) {
+  .newsletter-form--inline {
+    flex-direction: column;
+  }
+}
